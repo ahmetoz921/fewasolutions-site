@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://www.fewasolutions.com/">
 <meta name="theme-color" content="#F6F3EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#10140F" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F4D3A'/%3E%3Cpath d='M10 9h12v3.2h-8.2v3.6H20V19h-6.2v5H10z' fill='%23F6F3EC'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231F4D3A'/%3E%3Ctext x='7' y='25' font-family='Georgia,serif' font-weight='700' font-size='25' fill='%23F6F3EC'%3Ef%3C/text%3E%3Ccircle cx='23.5' cy='22.5' r='2.800' fill='%23FF8A4F'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -45,8 +45,8 @@ a{color:inherit}
 /* header */
 header{border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:.01em}
-.logo svg{flex:none}
+.logo{text-decoration:none;font:500 30px/1 var(--serif);letter-spacing:-0.03em;padding:6px 0}
+.logo i{font-style:normal;color:var(--accent)}
 nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;align-items:center}
 nav a{text-decoration:none;font-size:15px;color:var(--muted);padding:8px 0;display:inline-block}
 nav a:hover{color:var(--text)}
@@ -144,10 +144,7 @@ footer .bar{min-height:0;flex-wrap:wrap}
 
 <header>
   <div class="wrap bar">
-    <a class="logo" href="#" aria-label="FEWA Solutions home">
-      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="var(--brand)"/><path d="M10 9h12v3.2h-8.2v3.6H20V19h-6.2v5H10z" fill="var(--bg)"/></svg>
-      FEWA Solutions
-    </a>
+    <a class="logo" href="#" aria-label="FEWA Solutions home">fewa<i>.</i></a>
     <nav aria-label="Main">
       <ul>
         <li><a href="#services">Services</a></li>
