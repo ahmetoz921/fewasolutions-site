@@ -6,6 +6,9 @@
 <title>FEWA Solutions — Custom software for companies, and products of our own</title>
 <meta name="description" content="FEWA Solutions builds private ERP, CRM, automation and web solutions for companies, and runs its own online products: e-simcell, Online ALES Test, RockstarTürkiye and f1-facts.">
 <link rel="canonical" href="https://www.fewasolutions.com/">
+<link rel="alternate" hreflang="en" href="https://www.fewasolutions.com/">
+<link rel="alternate" hreflang="tr" href="https://www.fewasolutions.com/tr/">
+<link rel="alternate" hreflang="x-default" href="https://www.fewasolutions.com/">
 <meta property="og:title" content="FEWA Solutions — Custom software for companies, and products of our own">
 <meta property="og:description" content="Private ERP, CRM, automation and web solutions for companies, from a team that also runs four online products of its own.">
 <meta property="og:type" content="website">
@@ -16,148 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#F6F3EC; --surface:#FFFFFF; --text:#16201A; --muted:#56615A;
-  --line:#DAD5C7; --brand:#1F4D3A; --accent:#D9541E; --on-accent:#FFFFFF;
-  --serif:"Fraunces",Georgia,"Times New Roman",serif;
-  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    --bg:#10140F; --surface:#181E17; --text:#ECEFE6; --muted:#A3AC9F;
-    --line:#2A3229; --brand:#8FD1AE; --accent:#FF8A4F; --on-accent:#1A0E06;
-  }
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 var(--sans)}
-h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.1;letter-spacing:-0.015em;margin:0;text-wrap:balance}
-p{margin:0}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.skip{position:absolute;left:-999px;top:8px;background:var(--surface);padding:8px 12px;border-radius:6px}
-.skip:focus{left:8px;z-index:10}
-.label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
-
-/* header */
-header{border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
-.logo{text-decoration:none;font:500 30px/1 var(--serif);letter-spacing:-0.03em;padding:6px 0}
-.logo i{font-style:normal;color:var(--accent)}
-nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;align-items:center}
-nav a{text-decoration:none;font-size:15px;color:var(--muted);padding:8px 0;display:inline-block}
-nav a:hover{color:var(--text)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;
-  background:var(--accent);color:var(--on-accent);font-weight:600;text-decoration:none;font-size:16px;border:0}
-.btn:hover{filter:brightness(.94)}
-nav .btn{min-height:40px;padding:0 16px;font-size:15px;color:var(--on-accent)}
-.link{font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px}
-.link:hover{color:var(--brand)}
-
-/* hero */
-.hero{padding-block:96px 88px}
-.hero h1{font-size:clamp(40px,7vw,84px);max-width:14ch;margin-top:20px}
-.hero h1 em{font-style:italic;color:var(--brand)}
-.hero .lede{font-size:clamp(18px,2vw,21px);color:var(--muted);max-width:52ch;margin-top:28px}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:24px;margin-top:40px}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:80px}
-.strip div{padding:24px 24px 0 0}
-.strip div+div{padding-left:24px;border-left:1px solid var(--line)}
-.strip strong{display:block;font-family:var(--serif);font-weight:500;font-size:22px;margin-bottom:6px}
-.strip span{color:var(--muted);font-size:15.5px}
-
-/* sections */
-section{padding:96px 0;border-top:1px solid var(--line)}
-.head{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:end;margin-bottom:56px}
-.head h2{font-size:clamp(30px,4vw,46px);margin-top:14px}
-.head p{color:var(--muted);max-width:56ch}
-
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:32px 28px}
-.card .n{font-family:var(--serif);font-size:15px;color:var(--accent)}
-.card h3{font-size:26px;margin:14px 0 12px}
-.card p{color:var(--muted);font-size:16px}
-.card ul{list-style:none;margin:22px 0 0;padding:18px 0 0;border-top:1px solid var(--line);font-size:15.5px}
-.card li{padding:5px 0 5px 20px;position:relative}
-.card li::before{content:"";position:absolute;left:0;top:15px;width:8px;height:2px;background:var(--brand)}
-
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;counter-reset:s;list-style:none;margin:0;padding:0}
-.steps li{counter-increment:s;padding:28px 24px 0 0;border-top:2px solid var(--text)}
-.steps li+li{margin-left:20px}
-.steps li::before{content:"0" counter(s);font-family:var(--serif);color:var(--accent);font-size:15px}
-.steps h3{font-size:22px;margin:10px 0 8px}
-.steps p{color:var(--muted);font-size:16px}
-
-.why{display:grid;grid-template-columns:1fr 1.4fr;gap:48px}
-.why h2{font-size:clamp(30px,4vw,46px);margin-top:14px}
-.why dl{margin:0}
-.why dl div{padding:22px 0;border-top:1px solid var(--line)}
-.why dl div:last-child{border-bottom:1px solid var(--line)}
-.why dt{font-family:var(--serif);font-size:22px;margin-bottom:6px}
-.why dd{margin:0;color:var(--muted)}
-
-details{border-top:1px solid var(--line)}
-details:last-of-type{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font-family:var(--serif);font-size:21px;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:6px;top:18px;font-family:var(--sans);font-size:24px;color:var(--brand)}
-details[open] summary::after{content:"–"}
-details p{color:var(--muted);padding:0 0 24px;max-width:68ch}
-.faq{max-width:820px}
-
-.contact{background:var(--brand);color:var(--bg);border-top:0}
-.contact .label{color:inherit;opacity:.75}
-.contact h2{font-size:clamp(34px,5.4vw,64px);max-width:16ch;margin-top:16px}
-.contact p{max-width:52ch;margin-top:22px;opacity:.85}
-.contact :focus-visible{outline-color:var(--bg)}
-.contact .link:hover{color:inherit;opacity:.8}
-
-footer{padding:36px 0;font-size:15px;color:var(--muted)}
-footer .bar{min-height:0;flex-wrap:wrap}
-
-@media (max-width:900px){
-  .head,.why{grid-template-columns:1fr;gap:20px}
-  .head{margin-bottom:40px}
-  .cards{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr;row-gap:36px}
-  .steps li+li{margin-left:0}
-  .steps li{margin-right:20px}
-}
-@media (max-width:640px){
-  .wrap{padding:0 16px}
-  nav li:not(:last-child){display:none}
-  .hero{padding-block:56px}
-  section{padding:56px 0}
-  .strip{grid-template-columns:1fr;margin-top:48px}
-  .strip div,.strip div+div{padding:18px 0;border-left:0;border-bottom:1px solid var(--line)}
-  .steps{grid-template-columns:1fr}
-  .steps li{margin-right:0}
-  .cta .btn{width:100%}
-}
-
-.cards.two{grid-template-columns:repeat(2,1fr)}
-.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--text)}
-.esim{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;margin-top:72px}
-.esim h3{font-size:30px}
-.esim .sub{color:var(--muted);margin-top:14px;max-width:34ch}
-.esim .btn{margin-top:28px}
-.esim dl{margin:0}
-.esim dl div{padding:20px 0;border-top:1px solid var(--line)}
-.esim dl div:last-child{border-bottom:1px solid var(--line)}
-.esim dt{font-family:var(--serif);font-size:21px;margin-bottom:4px}
-.esim dd{margin:0;color:var(--muted)}
-.src{font-size:14px;color:var(--muted);margin-top:28px}
-@media (max-width:900px){.cards.two{grid-template-columns:1fr}.esim{grid-template-columns:1fr;gap:28px;margin-top:48px}}
-
-.cards.one{grid-template-columns:1fr}
-.cards.one .card p{max-width:60ch}
-.card .kind{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
-.card .link{display:inline-block;margin-top:24px}
-.card.product h3{margin-top:12px}
-</style>
+<link rel="stylesheet" href="/styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -172,6 +34,7 @@ footer .bar{min-height:0;flex-wrap:wrap}
         <li><a href="#products">Our products</a></li>
         <li><a href="#why">Why us</a></li>
         <li><a href="#faq">Questions</a></li>
+        <li class="lang"><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li>
         <li><a class="btn" href="#contact">Get in touch</a></li>
       </ul>
     </nav>
